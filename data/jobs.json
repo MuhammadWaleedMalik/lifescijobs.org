@@ -1,0 +1,239 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Pharmaceutical",
+      "icon": "Pill",
+      "jobCount": 23
+    },
+    {
+      "id": 2,
+      "name": "Pharmacy",
+      "icon": "Capsules",
+      "jobCount": 399
+    },
+    {
+      "id": 3,
+      "name": "Biotech",
+      "icon": "Beaker",
+      "jobCount": 0
+    },
+    {
+      "id": 4,
+      "name": "Medical Device",
+      "icon": "Stethoscope",
+      "jobCount": 150
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "GOOSE CREEK, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 2,
+      "title": "238040 - Assembler I",
+      "company": "VN2 COV - Given Imaging Vietnam Co., Ltd",
+      "location": "VNM-SG Ho Chi Minh City 14th Street, Vietnam",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "VN",
+      "logoColor": "slate"
+    },
+    {
+      "id": 3,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "SAINT LOUIS, MO",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 4,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "MONCKS CORNER, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 5,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "MOUNT PLEASANT, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 6,
+      "title": "Senior Product Manager",
+      "company": "AUS Medtronic Australia",
+      "location": "AUS-NSW Macquarie Park, Australia",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "AU",
+      "logoColor": "slate"
+    },
+    {
+      "id": 7,
+      "title": "Sr Marketing Specialist, ENWA",
+      "company": "EGT Medtronic Egypt LLC",
+      "location": "EGY-C Cairo Festival City, Egypt",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "EG",
+      "logoColor": "slate"
+    },
+    {
+      "id": 8,
+      "title": "Shift Lead",
+      "company": "Walgreens",
+      "location": "WOODINVILLE, WA",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 9,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "GOOSE CREEK, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 10,
+      "title": "Quality Engineer II",
+      "company": "VN2 COV - Given Imaging Vietnam Co., Ltd",
+      "location": "VNM-SG Ho Chi Minh City 14th Street, Vietnam",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "VN",
+      "logoColor": "slate"
+    },
+    {
+      "id": 11,
+      "title": "Sr Market Dev Specialist",
+      "company": "JPN Japan Distribution",
+      "location": "JPN-13 Tokyo Shinagawa, Japan",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "JP",
+      "logoColor": "slate"
+    },
+    {
+      "id": 12,
+      "title": "Emerging Store Manager",
+      "company": "Walgreens",
+      "location": "PORTLAND, OR",
+      "category": "Pharmacy",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 13,
+      "title": "Customer Service Associate",
+      "company": "Walgreens",
+      "location": "ROSELLE, NJ",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 14,
+      "title": "Sales Representative II (CS @ Hokkaido)",
+      "company": "JPN Japan Distribution",
+      "location": "JPN-01 Sapporo Odori, Japan",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "JP",
+      "logoColor": "slate"
+    },
+    {
+      "id": 15,
+      "title": "Training & Education Specialist, Affera",
+      "company": "AUS Medtronic Australia",
+      "location": "AUS-NSW Macquarie Park, Australia",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "AU",
+      "logoColor": "slate"
+    },
+    {
+      "id": 16,
+      "title": "Sr Marketing Specialist",
+      "company": "JPN Japan Distribution",
+      "location": "JPN-13 Tokyo Shinagawa, Japan",
+      "category": "Medical Device",
+      "employmentType": "Full-time",
+      "postedDaysAgo": 1,
+      "logo": "JP",
+      "logoColor": "slate"
+    },
+    {
+      "id": 17,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "DARLINGTON, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 18,
+      "title": "Pharmacy District Supervisor",
+      "company": "Walgreens",
+      "location": "AKRON, OH",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 19,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "DILLON, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    },
+    {
+      "id": 20,
+      "title": "Pharmacist",
+      "company": "Walgreens",
+      "location": "FLORENCE, SC",
+      "category": "Pharmacy",
+      "postedDaysAgo": 1,
+      "logo": "W",
+      "logoColor": "red"
+    }
+  ]
+}
