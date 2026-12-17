@@ -5,7 +5,8 @@ import Application from '@/models/Application';
 import Job from '@/models/Job';
 import { verifyToken } from '@/lib/auth';
 
-export async function PATCH(req: Request, { params }: { params: { id: string } }) {
+export async function PATCH(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
     await dbConnect();
     const token = cookies().get('token')?.value;
@@ -43,7 +44,8 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
   }
 }
 
-export async function DELETE(req: Request, { params }: { params: { id: string } }) {
+export async function DELETE(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
     await dbConnect();
     const token = cookies().get('token')?.value;
