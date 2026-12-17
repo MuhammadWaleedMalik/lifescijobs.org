@@ -10,6 +10,9 @@ interface User {
   role: 'Admin' | 'Employer' | 'JobSeeker';
   name?: string;
   companyName?: string;
+  profession?: string;
+  phoneNumber?: string;
+  experience?: string | number;
 }
 
 interface AuthContextType {
