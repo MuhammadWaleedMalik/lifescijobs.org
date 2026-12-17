@@ -20,7 +20,7 @@ export async function PATCH(req: Request, { params: routeParams }: { params: Pro
   const params = await routeParams;
   try {
     await dbConnect();
-    const token = cookies().get('token')?.value;
+    const token = (await cookies()).get('token')?.value;
     if (!token) return NextResponse.json({ error: 'Not authenticated' }, { status: 401 });
 
     const decoded: any = verifyToken(token);
@@ -45,7 +45,7 @@ export async function DELETE(req: Request, { params: routeParams }: { params: Pr
   const params = await routeParams;
   try {
     await dbConnect();
-    const token = cookies().get('token')?.value;
+    const token = (await cookies()).get('token')?.value;
     if (!token) return NextResponse.json({ error: 'Not authenticated' }, { status: 401 });
 
     const decoded: any = verifyToken(token);

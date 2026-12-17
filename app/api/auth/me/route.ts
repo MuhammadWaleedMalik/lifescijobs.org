@@ -7,7 +7,7 @@ import { verifyToken } from '@/lib/auth';
 export async function GET() {
   try {
     await dbConnect();
-    const token = cookies().get('token')?.value;
+    const token = (await cookies()).get('token')?.value;
 
     if (!token) {
       return NextResponse.json({ error: 'Not authenticated' }, { status: 401 });
