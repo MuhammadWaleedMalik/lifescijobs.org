@@ -12,6 +12,7 @@ interface User {
   companyName?: string;
   profession?: string;
   phoneNumber?: string;
+  description?: string;
   experience?: string | number;
 }
 
