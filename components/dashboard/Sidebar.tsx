@@ -57,7 +57,7 @@ export default function Sidebar({ role }: SidebarProps) {
            <div className="w-8 h-8 bg-red-600 rotate-45 flex items-center justify-center">
             <Briefcase className="w-5 h-5 text-white -rotate-45" />
           </div>
-          <span className="text-xl font-bold tracking-tight">Healthecareer</span>
+          <span className="text-xl font-bold tracking-tight">LifeSciJobs</span>
         </Link>
       </div>
 

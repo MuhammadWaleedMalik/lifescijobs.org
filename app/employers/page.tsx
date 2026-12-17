@@ -92,7 +92,7 @@ export default function EmployersPage() {
                     <Badge variant="secondary" className="bg-slate-100 text-slate-900 font-black">WHY US?</Badge>
                     <h2 className="text-4xl font-black text-slate-900 tracking-tight leading-tight">Scale Your Institutional Hiring With Ease.</h2>
                     <p className="text-slate-500 font-medium text-lg leading-relaxed">
-                        Healthecareer isn't just a job board. It's a recruitment suite tailored for the unique demands of medical HR.
+                        LifeSciJobs isn't just a job board. It's a recruitment suite tailored for the unique demands of medical HR.
                     </p>
                     <ul className="space-y-4">
                         {[

@@ -33,7 +33,7 @@ export default function PartnersPage() {
                 <Badge variant="outline" className="border-slate-300 text-slate-500 font-bold uppercase tracking-widest">For Institutions</Badge>
                 <h2 className="text-4xl font-black text-slate-900 tracking-tight">Scale Your Professional <br/>Reach Globally.</h2>
                 <div className="space-y-6">
-                    <PartnerBenefit icon={Zap} title="Direct API Access" desc="Seamlessly sync your internal job boards with Healthecareer database." />
+                    <PartnerBenefit icon={Zap} title="Direct API Access" desc="Seamlessly sync your internal job boards with LifeSciJobs database." />
                     <PartnerBenefit icon={Shield} title="Co-Branded Portals" desc="Create custom recruitment micro-sites for your university or association." />
                     <PartnerBenefit icon={Star} title="Priority Listing" desc="Partner institution jobs appear at the top of relevant search results." />
                 </div>

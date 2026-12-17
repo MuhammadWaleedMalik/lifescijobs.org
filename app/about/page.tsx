@@ -20,7 +20,7 @@ export default function AboutPage() {
               Healing the <span className="text-red-600">Hiring</span> Gap.
             </h1>
             <p className="text-slate-600 text-xl font-medium leading-relaxed mb-10">
-              Healthecareer was founded on a simple principle: medical recruitment should be as specialized as the care medical professionals provide every day. We bridge the gap between world-class institutions and top-tier talent.
+              LifeSciJobs was founded on a simple principle: medical recruitment should be as specialized as the care medical professionals provide every day. We bridge the gap between world-class institutions and top-tier talent.
             </p>
           </div>
         </div>

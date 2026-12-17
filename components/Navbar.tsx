@@ -41,7 +41,7 @@ export default function Navbar() {
               <Briefcase className="w-6 h-6 text-white -rotate-45" />
             </div>
             <span className="text-xl font-semibold text-gray-900 tracking-tight">
-              Healthecareer
+              LifeSciJobs
             </span>
           </Link>
 

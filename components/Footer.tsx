@@ -14,7 +14,7 @@ export default function Footer() {
                 <Briefcase className="w-6 h-6 text-white -rotate-45" />
               </div>
               <span className="text-xl font-bold text-white tracking-tight">
-                Healthecareer
+                LifeSciJobs
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-slate-400">
@@ -49,7 +49,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-white font-bold mb-6 text-lg">Healthecareer</h3>
+            <h3 className="text-white font-bold mb-6 text-lg">LifeSciJobs</h3>
             <ul className="space-y-4 text-sm">
               <li>
                 <Link href="/about" className="hover:text-red-500 transition-colors">
