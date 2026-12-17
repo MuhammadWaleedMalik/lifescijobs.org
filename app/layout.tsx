@@ -7,7 +7,9 @@ import { Toaster } from 'sonner';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Healthecareer - Healthcare Job Portal',
+  icons: {"icon":"/lifescijobs.png"},
+
+  title: "lifescijobs",
   description: 'Find the best healthcare jobs. Connecting top talent with leading medical companies.',
 };
 
