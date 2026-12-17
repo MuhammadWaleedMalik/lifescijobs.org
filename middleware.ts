@@ -1,23 +1,13 @@
-import { NextResponse } from 'next/server';
-import type { NextRequest } from 'next/request';
+import { NextResponse, type NextRequest } from 'next/server';
 import { verifyToken } from './lib/auth';
 
 export async function middleware(req: NextRequest) {
   const token = req.cookies.get('token')?.value;
   const { pathname } = req.nextUrl;
 
-  // Simple Edge-compatible JWT decoder
-  const decodeToken = (t: string) => {
-    try {
-      const payload = t.split('.')[1];
-      const decoded = atob(payload.replace(/-/g, '+').replace(/_/g, '/'));
-      return JSON.parse(decoded);
-    } catch (e) {
-      return null;
-    }
-  };
-
-  const decoded = token ? decodeToken(token) : null;
+  const payload = token ? verifyToken(token) : null;
+  const role = payload && typeof payload === 'object' ? payload.role : null;
+  const decoded = role === 'Admin' || role === 'Employer' || role === 'JobSeeker' ? { role } : null;
 
   // Protect dashboard routes
   if (pathname.startsWith('/dashboard')) {
@@ -50,5 +40,6 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
+  runtime: 'nodejs',
   matcher: ['/dashboard/:path*', '/login', '/signup'],
 };
