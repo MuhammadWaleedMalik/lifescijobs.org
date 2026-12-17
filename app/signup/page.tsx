@@ -53,7 +53,7 @@ export default function Signup() {
             <Briefcase className="w-6 h-6 text-white -rotate-45" />
           </div>
           <span className="text-2xl font-bold text-slate-900 tracking-tight">
-            Healthecareer
+            LifeSciJobs
           </span>
         </Link>
         <h2 className="mt-6 text-center text-3xl font-extrabold text-slate-900">
@@ -153,7 +153,7 @@ export default function Signup() {
                     </div>
                     <div className="space-y-2">
                       <Label htmlFor="email">Work Email</Label>
-                      <Input id="email" name="email" type="email" placeholder="hiring@hospital.com" required />
+                      <Input id="email" name="email" type="email" placeholder="Email address" required />
                     </div>
                   </div>
                   <div className="space-y-2">

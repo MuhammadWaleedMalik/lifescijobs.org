@@ -93,7 +93,7 @@ export default function Footer() {
 
         <div className="border-t border-slate-800 pt-8 text-center">
           <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} Healthecareer. All rights reserved.
+            © {new Date().getFullYear()} LifeSciJobs. All rights reserved.
           </p>
         </div>
       </div>

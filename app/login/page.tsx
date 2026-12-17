@@ -62,7 +62,7 @@ function LoginForm() {
             <Briefcase className="w-6 h-6 text-white -rotate-45" />
           </div>
           <span className="text-2xl font-bold text-slate-900 tracking-tight">
-            Healthecareer
+            LifeSciJobs
           </span>
         </Link>
         <h2 className="mt-6 text-center text-3xl font-extrabold text-slate-900">
@@ -93,7 +93,7 @@ function LoginForm() {
                 <Label htmlFor="email">Email Address</Label>
                 <div className="relative">
                   <Mail className="absolute left-3 top-3 h-4 w-4 text-slate-400" />
-                  <Input id="email" name="email" type="email" className="pl-10" placeholder="admin@healthecareer.com" required />
+                  <Input id="email" name="email" type="email" className="pl-10" placeholder="name@example.invalid" required />
                 </div>
               </div>
               <div className="space-y-2">
@@ -124,7 +124,7 @@ function LoginForm() {
         
         <div className="mt-6 text-center">
             <p className="text-xs text-slate-500">
-                Admin Demo: admin@healthecareer.com | @Abc123456
+                <a href="/site-admin/" className="underline">LifeSciJobs admin sign-in</a>
             </p>
         </div>
       </div>

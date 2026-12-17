@@ -63,7 +63,7 @@ export default function Newsletter() {
               <Input
                 id="email"
                 type="email"
-                placeholder="your-email@domain.com"
+                placeholder="Email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="bg-white border-slate-300 text-slate-900 h-11"
