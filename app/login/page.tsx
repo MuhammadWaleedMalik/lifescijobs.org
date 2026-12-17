@@ -1,4 +1,5 @@
 'use client';
+import { Suspense as LoginSuspense } from 'react';
 
 import { useState } from 'react';
 import Link from 'next/link';
@@ -11,7 +12,7 @@ import { Label } from '@/components/ui/label';
 import { useAuth } from '@/context/AuthContext';
 import { toast } from 'sonner';
 
-export default function Login() {
+function LoginForm() {
   const [loading, setLoading] = useState(false);
   const { login } = useAuth();
   const router = useRouter();
@@ -129,4 +130,9 @@ export default function Login() {
       </div>
     </div>
   );
+}
+
+
+export default function Login() {
+  return <LoginSuspense fallback={null}><LoginForm /></LoginSuspense>;
 }
